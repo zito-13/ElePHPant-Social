@@ -1,0 +1,285 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "Climate Crisis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "YEAR" 1979;
+    color: white;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    padding: 0% 1%;
+    align-items: center;
+    padding-right: 10px;
+    background: rgb(73, 148, 191);
+
+    img {
+        width: 50px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    a {
+        border: solid white 1px;
+        text-decoration: none;
+        color: white;
+        border-radius: 12px;
+        padding: 4px;
+
+    }
+}
+
+#titre2 {
+    font-family: "Climate Crisis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "YEAR" 1979;
+    color: black;
+    font-size: 30px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    margin: 1% 15%;
+
+    #zonepublication {
+        display: flex;
+        flex-direction: column;
+
+        padding: 10px;
+        width: 100%;
+        gap: 10px;
+
+
+        .publication {
+            display: flex;
+            flex-direction: column;
+
+            p {
+                text-align: center;
+            }
+
+        }
+    }
+
+    .publicationbox {
+        border: solid 1px #999999bb;
+        border-radius: 12px;
+        padding: 10px;
+        gap: 5px;
+        margin-bottom: 5px;
+        box-shadow: #999999bb 2px 2px;
+
+        p {
+            padding: 10px;
+        }
+
+        #button {
+            display: flex;
+            justify-content: end;
+            gap: 10px;
+            align-items: center;
+
+            #supprimer {
+                background: rgba(235, 21, 21, 0.513);
+                border: solid red 1px;
+                text-decoration: none;
+                color: white;
+                border-radius: 12px;
+                padding: 4px;
+                width: min-content;
+
+            }
+
+            #modifier {
+                background: rgba(243, 151, 31, 0.715);
+                border: solid orange 1px;
+                text-decoration: none;
+                color: white;
+                border-radius: 12px;
+                padding: 4px;
+                width: min-content;
+                font-size: 15px;
+            }
+        }
+    }
+}
+
+
+form {
+    display: contents;
+    border: solid 1px #999999bb;
+    box-shadow: #999999bb 2px 2px;
+    border-radius: 12px;
+    padding: 10px;
+    width: 98%;
+
+
+    h2 {
+        font-family: "Climate Crisis", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        font-variation-settings:
+            "YEAR" 1979;
+
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 100%;
+
+        div {
+            display: flex;
+            flex-direction: column;
+        }
+
+        textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #cccccc;
+            box-shadow: 1px 1px 1px #999999;
+
+        }
+
+        button {
+            font-size: 20px;
+            background-color: rgb(119, 179, 240);
+            color: white;
+            border-radius: 12px;
+            height: 40px;
+            font-family: "Climate Crisis", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings:
+                "YEAR" 1979;
+            color: white;
+
+        }
+
+    }
+
+
+}
+
+#edit {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 100%;
+
+    div {
+        display: flex;
+        flex-direction: column;
+    }
+
+    textarea {
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #cccccc;
+        box-shadow: 1px 1px 1px #999999;
+
+    }
+
+    button {
+        font-size: 20px;
+        background-color: rgb(124, 189, 123);
+        color: white;
+        border-radius: 12px;
+        height: 40px;
+        font-family: "Climate Crisis", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        font-variation-settings:
+            "YEAR" 1979;
+        color: white;
+
+    }
+
+    a {
+        font-size: 20px;
+        border: solid black 1px;
+        text-decoration: none;
+        background: rgb(243, 151, 31);
+        border-radius: 12px;
+        color: white;
+        text-align: center;
+        padding: 4px;
+        font-family: "Climate Crisis", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        font-variation-settings:
+            "YEAR" 1979;
+    }
+}
+
+.reactions {
+    display: flex;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.btn-like,
+.btn-dislike {
+    border: 1px solid #ccc;
+    background: #f5f5f5;
+    padding: 4px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-like.active {
+    background: #d4edda;
+    border-color: #28a745;
+    font-weight: bold;
+}
+
+.btn-dislike.active {
+    background: #f8d7da;
+    border-color: #dc3545;
+    font-weight: bold;
+}
+
+#like {
+    border: none;
+    box-shadow: none;
+    width: min-content;
+}
+
+#dislike {
+    border: none;
+    box-shadow: none;
+    width: min-content;
+}
